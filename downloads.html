@@ -110,12 +110,18 @@
   </script>
 
   <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XVYMNTZLQJ"></script>
   <script>
+    // bot-guard: automated browsers (navigator.webdriver) get no GA4 or AdSense. See scripts/fix_bot_guard.py.
     window.dataLayer = window.dataLayer || [];
-    function gtag(){ dataLayer.push(arguments); }
-    gtag('js', new Date());
-    gtag('config', 'G-XVYMNTZLQJ');
+    function gtag(){dataLayer.push(arguments);}
+    (function () {
+      if (navigator.webdriver) return;
+      function load(src, cors) { var s = document.createElement('script'); s.async = true; s.src = src; if (cors) s.crossOrigin = 'anonymous'; document.head.appendChild(s); }
+      gtag('js', new Date());
+      gtag('config', 'G-XVYMNTZLQJ');
+      load('https://www.googletagmanager.com/gtag/js?id=G-XVYMNTZLQJ');
+      load('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7495143337429327', true);
+    })();
   </script>
 
   <style>
@@ -157,8 +163,6 @@
   <h1>📥 All Worksheet PDFs: Quick Download List</h1>
   <p>Teachings.AI offers a collection of <strong>free downloadable worksheets</strong> for early learners. Perfect for <em>preschool, nursery, LKG, UKG, and kindergarten</em> kids — covering alphabets, numbers, math, coloring, fruits, shapes, and more.</p>
 
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7495143337429327"
-     crossorigin="anonymous"></script>
 
   <h2>Browse Worksheets by Category</h2>
 

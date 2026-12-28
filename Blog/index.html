@@ -76,12 +76,18 @@
     }
   </style>
   <!-- Google Analytics 4 -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XVYMNTZLQJ"></script>
   <script>
+    // bot-guard: automated browsers (navigator.webdriver) get no GA4 or AdSense. See scripts/fix_bot_guard.py.
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-XVYMNTZLQJ');
+    (function () {
+      if (navigator.webdriver) return;
+      function load(src, cors) { var s = document.createElement('script'); s.async = true; s.src = src; if (cors) s.crossOrigin = 'anonymous'; document.head.appendChild(s); }
+      gtag('js', new Date());
+      gtag('config', 'G-XVYMNTZLQJ');
+      load('https://www.googletagmanager.com/gtag/js?id=G-XVYMNTZLQJ');
+      load('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7495143337429327', true);
+    })();
   </script>
   <!-- End Analytics 4 -->
   <link rel="stylesheet" href="/css/site-header.css">
@@ -152,8 +158,6 @@
 
 <div class="blog-container">
   <!-- Example Blog Post -->
-   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7495143337429327"
-     crossorigin="anonymous"></script>
    <div class="blog-post">
     <h2>🔊 New Phonics Letter-Sound Pages + Fantasy World Characters | Teachings.AI</h2>
     <div class="blog-date">Sept 15, 2026</div>

@@ -186,12 +186,18 @@
   }
   </script>
   <!-- Google Analytics 4 -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XVYMNTZLQJ"></script>
   <script>
+    // bot-guard: automated browsers (navigator.webdriver) get no GA4 or AdSense. See scripts/fix_bot_guard.py.
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-XVYMNTZLQJ');
+    (function () {
+      if (navigator.webdriver) return;
+      function load(src, cors) { var s = document.createElement('script'); s.async = true; s.src = src; if (cors) s.crossOrigin = 'anonymous'; document.head.appendChild(s); }
+      gtag('js', new Date());
+      gtag('config', 'G-XVYMNTZLQJ');
+      load('https://www.googletagmanager.com/gtag/js?id=G-XVYMNTZLQJ');
+      load('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7495143337429327', true);
+    })();
   </script>
   <script type="application/ld+json">
   {
@@ -210,8 +216,6 @@
     <h1>🎨 Fun Scratch Card Games for Kids – Alphabets, Animals, Fruits & More!</h1>
     <p>Discover interactive learning: scratch, reveal, and learn with Teachings.AI! Free games for preschoolers to explore alphabets, animals, birds, fruits, and body parts.</p>
   </header>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7495143337429327"
-     crossorigin="anonymous"></script>
 <!-- ad 2 -->
   <main>
     <article>

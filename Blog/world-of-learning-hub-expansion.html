@@ -53,12 +53,18 @@
   }
   </script>
   <!-- Google Analytics 4 -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XVYMNTZLQJ"></script>
   <script>
+    // bot-guard: automated browsers (navigator.webdriver) get no GA4 or AdSense. See scripts/fix_bot_guard.py.
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-XVYMNTZLQJ');
+    (function () {
+      if (navigator.webdriver) return;
+      function load(src, cors) { var s = document.createElement('script'); s.async = true; s.src = src; if (cors) s.crossOrigin = 'anonymous'; document.head.appendChild(s); }
+      gtag('js', new Date());
+      gtag('config', 'G-XVYMNTZLQJ');
+      load('https://www.googletagmanager.com/gtag/js?id=G-XVYMNTZLQJ');
+      load('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7495143337429327', true);
+    })();
   </script>
 </head>
 <body>
@@ -66,7 +72,6 @@
     <h1>🚀 7 New Topics Just Landed in Our World of Learning Hub!</h1>
     <p>Shapes, Numbers, Scientists, Plants, Body Organs, Nature Explorer, and Community Helpers — dozens of new free reading pages for curious kids.</p>
   </header>
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7495143337429327" crossorigin="anonymous"></script>
   <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7495143337429327" data-ad-slot="3676277973" data-ad-format="auto" data-full-width-responsive="true"></ins>
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
   <main>

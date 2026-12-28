@@ -36,12 +36,18 @@
   <meta property="og:type" content="website">
 
   <!-- Google Analytics -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XVYMNTZLQJ"></script>
   <script>
+    // bot-guard: automated browsers (navigator.webdriver) get no GA4 or AdSense. See scripts/fix_bot_guard.py.
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-XVYMNTZLQJ');
+    (function () {
+      if (navigator.webdriver) return;
+      function load(src, cors) { var s = document.createElement('script'); s.async = true; s.src = src; if (cors) s.crossOrigin = 'anonymous'; document.head.appendChild(s); }
+      gtag('js', new Date());
+      gtag('config', 'G-XVYMNTZLQJ');
+      load('https://www.googletagmanager.com/gtag/js?id=G-XVYMNTZLQJ');
+      load('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7495143337429327', true);
+    })();
   </script>
 
   <!-- Critical Responsive CSS -->
@@ -289,8 +295,6 @@
     <a href="https://twitter.com/teachingsai" target="_blank" aria-label="Twitter"><img loading="lazy" height="24" width="24" src="https://cdn.jsdelivr.net/gh/Pravin2311/Teachings.ai@main/assets/images/twitter.png" alt="Twitter"/></a>
     <a href="https://www.youtube.com/@teachingsai" target="_blank" aria-label="YouTube"><img loading="lazy" height="24" width="24" src="https://cdn.jsdelivr.net/gh/Pravin2311/Teachings.ai@main/assets/images/youtube.png" alt="YouTube"/></a>
   </div>
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7495143337429327"
-     crossorigin="anonymous"></script>
   <main>
     <div class="scroll-instruction">
       <div class="scroll-text">This WEBSITE is for SALE : $1,25,000! Contact - Support@teachings.ai</div>
