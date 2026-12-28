@@ -6763,5 +6763,27 @@
         "verdict": "interim -- not conclusive yet"
       }
     ]
+  },
+  {
+    "id": "bot-guard",
+    "date": "2026-12-28",
+    "commits": [
+      "36d7a73",
+      "26739e0"
+    ],
+    "pages_regex": ".*",
+    "change": "All 558 pages: static gtag.js and adsbygoogle.js loaders replaced by one inline block that loads both only when navigator.webdriver is not set (scripts/fix_bot_guard.py). Ad slots unchanged.",
+    "hypothesis": "Scripted Direct traffic (28d to 12-25: Singapore 835 users, (not set) 722, Ashburn 40, all ~1% engagement) stops being counted in GA4 and stops requesting ads, which lowers invalid-traffic risk on the AdSense account. Real-visitor metrics and search are not expected to move; AdSense page views should drop and RPM rise.",
+    "metric": "impressions",
+    "secondary_metrics": [
+      "position"
+    ],
+    "primary_measure_outside_gsc": "GA4 Direct users from Singapore, (not set) and Ashburn (city_channel) vs the 28d to 2026-12-25; AdSense page views, earnings and page RPM for www.teachings.ai. Organic Search users should be unchanged. Bots that hide navigator.webdriver are not caught.",
+    "window_days": 28,
+    "evaluate_after": "2027-01-25",
+    "status": "running",
+    "confounders": "Site-wide, no control group. Deployed the same day the Oct-Nov experiment holds were released, so later content edits overlap. Performance/measurement-only (holds_back false).",
+    "next_action": "After 2027-01-25: compare Direct users by city and AdSense RPM against the pre-period; if real-visitor earnings fell, check that adsbygoogle.js still loads in a normal browser.",
+    "holds_back": false
   }
 ]
