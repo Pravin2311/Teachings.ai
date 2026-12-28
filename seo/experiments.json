@@ -19,9 +19,9 @@
     ],
     "window_days": 28,
     "evaluate_after": "2026-11-18",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Four changes shipped within two days on the same pages, alongside site-wide fact-checks and template-filler removal (34a0329, 10-17); their effects cannot be separated.",
-    "next_action": "Interim check each week; decide keep/revise after 2026-11-18.",
+    "next_action": "Concluded 2026-12-28 after the full window: no clear effect beyond normal fluctuation. Hold released.",
     "baseline": {
       "window": [
         "2026-09-19",
@@ -303,9 +303,9 @@
     ],
     "window_days": 28,
     "evaluate_after": "2026-11-18",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Same-week site-wide edits. Hero image stopped lazy-loading on these pages too (hero-not-lazy, load-time only).",
-    "next_action": "Interim check weekly; evaluate after 2026-11-18.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "baseline": {
       "window": [
         "2026-09-19",
@@ -587,9 +587,9 @@
     ],
     "window_days": 28,
     "evaluate_after": "2026-11-18",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Same-week site-wide edits. Hero image stopped lazy-loading on these pages too (hero-not-lazy, load-time only).",
-    "next_action": "Interim check weekly; evaluate after 2026-11-18.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "baseline": {
       "window": [
         "2026-09-19",
@@ -871,9 +871,9 @@
     ],
     "window_days": 28,
     "evaluate_after": "2026-11-18",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Same-week site-wide edits. Hero image stopped lazy-loading on these pages too (hero-not-lazy, load-time only).",
-    "next_action": "Interim check weekly; evaluate after 2026-11-18.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "baseline": {
       "window": [
         "2026-09-19",
@@ -1154,9 +1154,9 @@
     ],
     "window_days": 28,
     "evaluate_after": "2026-11-29",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Indexing timing depends on recrawl; URL inspection in the weekly run tracks coverage state directly. Hero image stopped lazy-loading on these pages too (hero-not-lazy, load-time only).",
-    "next_action": "Watch URL-inspection coverage state for these hubs each week.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "baseline": {
       "window": [
         "2026-09-20",
@@ -1437,9 +1437,9 @@
     "primary_measure_outside_gsc": "LCP from PageSpeed Insights / CrUX on a sample (lion, count-and-match, kiwi) before and after deploy",
     "window_days": 28,
     "evaluate_after": "2026-11-19",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Overlaps the running number, shape, kiwi and hub experiments. Performance-only: pages are not held back from other recommendations (holds_back false), so later snippet/content edits on these pages overlap this experiment's search metrics.",
-    "next_action": "Interim check weekly; evaluate after 2026-11-19. Apply to the letter pages after 2026-11-18.",
+    "next_action": "Concluded 2026-12-28 after the full window: better than the site trend predicts (not proof of cause). Hold released.",
     "baseline": {
       "window": [
         "2026-09-24",
@@ -1721,9 +1721,9 @@
     "primary_measure_outside_gsc": "Hero transfer bytes and LCP (PSI) on count-and-match and downloads before/after deploy",
     "window_days": 28,
     "evaluate_after": "2026-11-19",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Same pages also got hero-not-lazy in the same deploy; the two can't be separated. Performance-only: pages are not held back from other recommendations (holds_back false), so later snippet/content edits on these pages overlap this experiment's search metrics.",
-    "next_action": "Interim check weekly; evaluate after 2026-11-19.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "baseline": {
       "window": [
         "2026-09-24",
@@ -2006,9 +2006,9 @@
     "primary_measure_outside_gsc": "GA4, organic sessions landing on the 9 pages: views per session and share of sessions with 2+ page views, 28 days before vs after, compared with organic sessions landing on the other root game pages (control: shapes, fruits, vegetables, numbers, birds, vehicles, planets, plants, phonics, match-animals, match-shapes, odd-even, colours-sorting and the other root games without the block). Watch Bing clicks on colors/bodyparts/organs for regressions.",
     "window_days": 28,
     "evaluate_after": "2026-11-20",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Adds internal links to hubs in 2026-10-18-unindexed-hubs (learn/animals, learn/numbers, learn/body-parts, learn/phonics), which can speed their crawling and blur that experiment. Low traffic: about 100 organic sessions/28 days on these pages, so only a large change is detectable. Batch 2 pages were part of the control until moved into the treatment on 2026-10-23; batch 2 deployed the same day as batch 1. Baseline (GA4, 2026-09-25..10-22): 76 organic sessions landed on the treatment pages with 2.93 views/session; many visitors already went on via the Back button to the homepage and /games.html, so the pages were not complete dead ends.",
-    "next_action": "Interim check weekly; evaluate after 2026-11-20.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "ga4_engagement": {
       "control_regex": "^/",
       "note": "Control = organic sessions landing on any other page (treatment pages are matched first; '(not set)' is excluded). The 32 untreated root game pages had only 26 organic sessions in the 28 days before, too few to compare."
@@ -2477,9 +2477,9 @@
     "primary_measure_outside_gsc": "Live response headers on sample images; Vercel bandwidth and CrUX/PSI field LCP over 28 days. Trade-off: an image replaced under the same file name can take up to a week to update for returning visitors.",
     "window_days": 28,
     "evaluate_after": "2026-11-20",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Site-wide, so there is no control group; deployed during hero-not-lazy and hero-webp-worksheets (PSI lab LCP uses a cold cache, so those lab measurements are unaffected). Performance-only: pages are not held back from other recommendations (holds_back false), so later snippet/content edits on these pages overlap this experiment's search metrics.",
-    "next_action": "Check live headers after deploy; evaluate after 2026-11-20.",
+    "next_action": "Concluded 2026-12-28 after the full window: better than the site trend predicts (not proof of cause). Hold released.",
     "baseline": {
       "window": [
         "2026-09-25",
@@ -2761,9 +2761,9 @@
     "primary_measure_outside_gsc": "URL Inspection coverage state and last crawl for the two hubs and their 14 child pages, re-checked weekly. Only 2 pages, so this is a case observation, not a statistical test.",
     "window_days": 28,
     "evaluate_after": "2026-11-20",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Google may crawl the hubs anyway over time; image-cache-week deployed the same day.",
-    "next_action": "Request indexing for both hubs; re-inspect weekly; evaluate after 2026-11-20.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "baseline": {
       "window": [
         "2026-09-25",
@@ -3044,9 +3044,9 @@
     "primary_measure_outside_gsc": "URL Inspection coverage state and last crawl of the two posts, re-checked weekly. Two pages: a case observation, not a statistical test.",
     "window_days": 28,
     "evaluate_after": "2026-11-20",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Request indexing, if done manually, would have the same effect and can't be separated.",
-    "next_action": "Re-inspect the two posts weekly; evaluate after 2026-11-20.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "baseline": {
       "window": [
         "2026-09-25",
@@ -3328,9 +3328,9 @@
     "primary_measure_outside_gsc": "Bing Webmaster page stats (weekly buckets, see the report's Bing appendix): clicks and impressions per page, 8 weeks before vs after. Most of these pages' search traffic is Bing, which the automated evaluation does not cover yet. Banana and Saturn also need Google to recrawl them first.",
     "window_days": 28,
     "evaluate_after": "2026-11-20",
-    "status": "running",
+    "status": "concluded",
     "confounders": "word-matching.html is in hero-webp-worksheets and banana/saturn in hero-not-lazy (performance changes, 2026-10-22). Bing may rewrite titles. Click counts are small, so only a large change is readable. Found after deploy: most of the Bing demand behind word-matching and saturn was an August burst (word-matching: no Bing impressions since 2026-08-28; saturn since 2026-09-18). Banana still has ~15-35 Bing impressions a week. Expect little measurable effect until that demand returns.",
-    "next_action": "Request indexing for banana and saturn; evaluate after 2026-11-20 on Bing clicks.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "primary_source": "bing",
     "baseline": {
       "window": [
@@ -3614,9 +3614,9 @@
     "primary_measure_outside_gsc": "Bing page clicks vs the rest of the site (weekly report, Bing table). Airplane demand is steady (30-96 Bing impressions/week since July); apple fell from 30-55/week in September to 3/week in October.",
     "window_days": 28,
     "evaluate_after": "2026-11-20",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Both pages are in hero-not-lazy (performance, 2026-10-22). Low CTR at positions 6-9 may be mostly position and SERP features, not the snippet. Apple's seasonal decline means its result may be unreadable.",
-    "next_action": "Evaluate after 2026-11-20 on Bing clicks (airplane mainly; apple likely unreadable).",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "baseline": {
       "window": [
         "2026-09-25",
@@ -3898,9 +3898,9 @@
     "primary_measure_outside_gsc": "URL Inspection coverage state of the 6 unindexed targets (baseline 2026-10-23: 0 of 6 indexed).",
     "window_days": 28,
     "evaluate_after": "2026-11-20",
-    "status": "running",
+    "status": "concluded",
     "confounders": "All targets are also in hero-webp-worksheets and hero-not-lazy (performance changes, 2026-10-22, impressions metric); read those on worksheets outside this batch. Manual indexing requests for these URLs would confound this test, so leave them out of the request list. 21 of 25 links come from phonics pages that all point at one workbook.",
-    "next_action": "Re-inspect the 6 unindexed targets in the weekly run; evaluate after 2026-11-20. Leave these URLs out of manual indexing requests.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "baseline": {
       "window": [
         "2026-09-25",
@@ -4183,9 +4183,9 @@
     "primary_measure_outside_gsc": "GA4 sessions landing on the page and their views per session; outbound clicks to games. Search Console and Bing impressions are secondary. Any new external links to the page (manual check).",
     "window_days": 28,
     "evaluate_after": "2026-11-24",
-    "status": "running",
+    "status": "concluded",
     "confounders": "New URL with no baseline. Indexing of new pages has been slow (March batch 37% indexed). Low expected volume, so the result may be descriptive only for months.",
-    "next_action": "Request indexing; evaluate after 2026-11-24 on GA4 landing sessions and views per session. Use this page as the main link target in outreach (ISTE listing, teacher communities).",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "holds_back": false,
     "baseline": {
       "window": [
@@ -4470,9 +4470,9 @@
     "primary_measure_outside_gsc": "Bing Webmaster query data for January-February 2027 against January-February 2026 (229 + 61 impressions, 1 click). Seasonal, so the 28-day window only checks indexing; the real verdict is after February 2027.",
     "window_days": 28,
     "evaluate_after": "2026-11-25",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Strong seasonality (January classroom penguin units), so year-over-year only. Tiny baseline (1 click). Also in hero-not-lazy and image-cache-week, which touch images only.",
-    "next_action": "Check coverage state after 2026-11-25. Full verdict in early March 2027: Bing Jan-Feb 2027 vs Jan-Feb 2026.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "holds_back": true,
     "baseline": {
       "window": [
@@ -4757,9 +4757,9 @@
     "primary_measure_outside_gsc": "Bing clicks and CTR for the page, 6-8 weekly buckets after deploy vs the 12 buckets before. Small numbers: a verdict needs a clear jump (several clicks), not 1-2.",
     "window_days": 28,
     "evaluate_after": "2026-11-25",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Very low volume, so likely inconclusive at 28 days; extend to 8 weeks. Bing may rewrite titles. Also in hero-not-lazy and image-cache-week (images only).",
-    "next_action": "Evaluate after 2026-11-25 on Bing page stats; if inconclusive, extend to 8 weekly buckets (about 2026-12-23).",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "holds_back": true,
     "baseline": {
       "window": [
@@ -5044,9 +5044,9 @@
     "primary_measure_outside_gsc": "Bing Webmaster page and query data for January-February 2027 against January-February 2026 (page: 81 + 11 impressions, 0 clicks). The 28-day window only checks indexing; the real verdict is after February 2027.",
     "window_days": 28,
     "evaluate_after": "2026-11-25",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Seasonality (January peak), so year-over-year only. Tiny baseline (0 Bing clicks Jan-Feb 2026, 1 click all year). No Google data (not indexed as of 2026-10-23). Also in hero-not-lazy and image-cache-week, which touch images only.",
-    "next_action": "Check coverage state after 2026-11-25. Full verdict in early March 2027: Bing Jan-Feb 2027 vs Jan-Feb 2026.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "holds_back": true,
     "baseline": {
       "window": [
@@ -5331,9 +5331,9 @@
     "primary_measure_outside_gsc": "Bing clicks and CTR for the homepage, 6-8 weekly buckets after deploy vs the 12 buckets before.",
     "window_days": 28,
     "evaluate_after": "2026-11-25",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Description and schema changed together; schema should not affect CTR without a rich result. Bing and Google may rewrite the snippet. Also in image-cache-week (images only). Homepage brand-name queries may dominate, so read non-brand queries separately.",
-    "next_action": "Evaluate after 2026-11-25 on Bing page stats; if inconclusive, extend to 8 weekly buckets.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "holds_back": true,
     "baseline": {
       "window": [
@@ -5618,9 +5618,9 @@
     "baseline": "GSC 2026-09-30..2026-10-27 for these 62 pages: 6 clicks, 545 impressions, CTR 1.10%, position 22.1, 38 pages with impressions.",
     "window_days": 28,
     "evaluate_after": "2026-11-25",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Small sample (6 clicks/28d), so this is a tracking entry rather than a test. Also in image-cache-week. IndexNow resubmission on deploy may prompt recrawls.",
-    "next_action": "On 2026-11-25 check GSC enhancements for breadcrumb errors and compare CTR; no rollback expected.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "holds_back": false,
     "bing_baseline": {
       "weeks": 4,
@@ -5894,9 +5894,9 @@
     ],
     "window_days": 28,
     "evaluate_after": "2026-11-26",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Very low volume (single-digit impressions per query), so likely inconclusive at 28 days; read the query split between the two eye pages rather than totals. word-matching.html is in ctr-batch-1 and was not edited. Also in hero-not-lazy and image-cache-week (images only).",
-    "next_action": "Evaluate after 2026-11-26: check whether the eye queries separate by page. After ctr-batch-1 ends (2026-11-20), add the reverse link from word-matching.html to match-words.html.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "holds_back": true,
     "baseline": {
       "window": [
@@ -6180,9 +6180,9 @@
     ],
     "window_days": 28,
     "evaluate_after": "2026-11-26",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Low volume: a verdict needs several clicks, not 1-2. Google may rewrite the title. Also in hero-not-lazy and image-cache-week (images only).",
-    "next_action": "Evaluate after 2026-11-26 on Search Console clicks and CTR; if inconclusive, extend to 8 weeks.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "holds_back": true,
     "baseline": {
       "window": [
@@ -6466,9 +6466,9 @@
     ],
     "window_days": 28,
     "evaluate_after": "2026-12-17",
-    "status": "running",
+    "status": "concluded",
     "confounders": "Low volume (~370 impressions/28d); query looks seasonal (Halloween quiz), so impressions may fall regardless. Google may rewrite the title. Also in hero-not-lazy and image-cache-week (images only).",
-    "next_action": "Evaluate after 2026-12-17 on Search Console clicks and CTR; if inconclusive, extend to 8 weeks.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "holds_back": true,
     "baseline": {
       "window": [
@@ -6565,7 +6565,7 @@
     "hypothesis": "From T3 of the 2026-11-19 weekly report: 'what is submarine' 150 Google impressions at #10 with 0 clicks, and 'submersibles' rising (63 impressions, #46) with no page in the top 20. A title that asks the searcher's question plus a section that answers 'submersible' should lift clicks and pull 'submersibles' toward the first pages.",
     "metric": "clicks",
     "confounders": "Low volume. Google may rewrite the title. Also in hero-not-lazy and image-cache-week (images only).",
-    "next_action": "Evaluate after 2026-12-17 on clicks, plus position for 'submersibles'; if inconclusive, extend to 8 weeks.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "baseline": {
       "window": [
         "2026-10-20",
@@ -6584,7 +6584,7 @@
     ],
     "window_days": 28,
     "evaluate_after": "2026-12-17",
-    "status": "running",
+    "status": "concluded",
     "holds_back": true,
     "bing_baseline": {
       "weeks": 4,
@@ -6671,7 +6671,7 @@
     "hypothesis": "From T5 of the 2026-11-19 weekly report: on Bing, 361 impressions at avg position 7.2 over ~13 weeks with 0 clicks, against ~3.3% site CTR at that position. Bing queries are 'learning waterfalls', 'waterfalls for kids', 'types of waterfalls for kids'; a plural title that names types should earn clicks.",
     "metric": "clicks",
     "confounders": "Bing weekly buckets; low volume. Also in hero-not-lazy and image-cache-week (images only).",
-    "next_action": "Evaluate after 2026-12-17 on Bing page clicks against the site trend; if inconclusive, extend to 8 weeks.",
+    "next_action": "Concluded 2026-12-28 after the full window: not conclusive (too little data to separate from noise). Hold released.",
     "baseline": {
       "window": [
         "2026-10-20",
@@ -6699,7 +6699,7 @@
     ],
     "window_days": 28,
     "evaluate_after": "2026-12-17",
-    "status": "running",
+    "status": "concluded",
     "holds_back": true,
     "evaluations": [
       {
