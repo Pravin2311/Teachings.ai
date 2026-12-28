@@ -49,7 +49,7 @@ GA_RE = re.compile(
 )
 AD_RE = re.compile(
     r'[ \t]*<script async src="https://pagead2\.googlesyndication\.com/pagead/js/adsbygoogle\.js\?client='
-    + re.escape(AD_CLIENT) + r'" crossorigin="anonymous"></script>[ \t]*\r?\n?'
+    + re.escape(AD_CLIENT) + r'"\s+crossorigin="anonymous"></script>[ \t]*\r?\n?'
 )
 
 
@@ -96,7 +96,7 @@ def main():
             nl = "\r\n" if "\r\n" in src else "\n"
             out = src[:ga.start()] + guard(bool(ads), nl) + src[ga.end():]
             out = AD_RE.sub("", out, count=1)
-            if "gtag/js?id=" + GA_ID + '"' in out or 'adsbygoogle.js?client=' + AD_CLIENT + '" crossorigin' in out:
+            if "gtag/js?id=" + GA_ID + '"' in out or AD_RE.search(out):
                 unmatched.append(rel)
                 continue
             changed.append(rel)
