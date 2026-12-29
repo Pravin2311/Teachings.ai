@@ -6791,10 +6791,11 @@
     "date": "2026-12-29",
     "commits": [
       "78f0c32",
-      "70f61e6"
+      "70f61e6",
+      "c2405d1"
     ],
     "pages_regex": "^/learn/(animals|birds|fruits|vegetables)/index\\.html$",
-    "change": "The Related Learning block on 182 pages now links the animals, birds, fruits and vegetables hubs (scripts/fix_hub_related_links.py); the vegetables, fruits and birds hubs link their sibling hubs in body text. Inbound internal links went from 4/6/14/18 to 187/188/197/200 pages. The hub pages' own content is unchanged apart from one sentence each. Same day (second commit): the vegetables and fruits hubs got new body content (plant-part and where-fruits-grow tables, nutrient notes replacing unsupported health claims, activities, a 5-question FAQ with FAQPage schema) and new meta descriptions; about 500 -> 1,317 and 1,198 words.",
+    "change": "The Related Learning block on 182 pages now links the animals, birds, fruits and vegetables hubs (scripts/fix_hub_related_links.py); the vegetables, fruits and birds hubs link their sibling hubs in body text. Inbound internal links went from 4/6/14/18 to 187/188/197/200 pages. The hub pages' own content is unchanged apart from one sentence each. Same day (second commit): the vegetables and fruits hubs got new body content (plant-part and where-fruits-grow tables, nutrient notes replacing unsupported health claims, activities, a 5-question FAQ with FAQPage schema) and new meta descriptions; visible words 212 -> 760 and 238 -> 690. Third commit, same day, at the owner's request: the birds (179 -> 747 visible words) and animals (465 -> 805) hubs got the same treatment (tables linking every page, activities, factual FAQs with matching FAQPage schema; birds title and descriptions rewritten).",
     "hypothesis": "The vegetables hub (unknown to Google), and the birds and animals hubs (crawled, not indexed) get discovered or re-crawled and indexed once they are linked site-wide like the shapes and alphabet hubs, and start to earn impressions.",
     "metric": "impressions",
     "secondary_metrics": [
@@ -6804,8 +6805,8 @@
     "window_days": 28,
     "evaluate_after": "2027-01-26",
     "status": "running",
-    "confounders": "Overlaps bot-guard (site-wide, measurement only). The owner may request indexing for the vegetables hub by hand, which would also explain a change in its state. The 178 pages carrying the block get four extra links but are not the measured pages. The vegetables and fruits hubs changed content and links together, so a result there cannot be split between the two; the birds and animals hubs changed only in links.",
-    "next_action": "After 2027-01-26: re-inspect the four hubs. Birds and animals isolate the link effect; vegetables and fruits show links plus content. If birds/animals are still not indexed, give them the same content treatment.",
+    "confounders": "Overlaps bot-guard (site-wide, measurement only). The owner may request indexing for the vegetables hub by hand, which would also explain a change in its state. The 178 pages carrying the block get four extra links but are not the measured pages. All four hubs changed content and links on the same day, so any change cannot be split between the two; there is no link-only control.",
+    "next_action": "After 2027-01-26: re-inspect the four hubs and compare impressions with the pre-period. A change reflects links and content together. If any hub is still not indexed, look at how its child pages differ from indexed ones before editing again.",
     "holds_back": false
   }
 ]
