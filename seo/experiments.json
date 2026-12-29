@@ -6170,7 +6170,7 @@
     ],
     "pages_regex": "/learn/phonics/yak\\.html$",
     "primary_source": "gsc",
-    "change": "Title 'Y is for Yak \u2013 Fun Phonics for Kids | Teachings.ai' -> 'Y for Yak: Letter Y Sound, Yak Picture & Facts for Kids'. Description names what the page has (yak picture, the 'yuh' sound, where yaks live, how they stay warm, quiz). og/twitter aligned; hero alt 'Yak' -> 'A shaggy yak for Y is for yak'. No body change.",
+    "change": "Title 'Y is for Yak – Fun Phonics for Kids | Teachings.ai' -> 'Y for Yak: Letter Y Sound, Yak Picture & Facts for Kids'. Description names what the page has (yak picture, the 'yuh' sound, where yaks live, how they stay warm, quiz). og/twitter aligned; hero alt 'Yak' -> 'A shaggy yak for Y is for yak'. No body change.",
     "hypothesis": "From F3 of the 2026-10-28 delta audit: 153 Google impressions, 0 clicks at position 8.6 in 28 days; 'y for yak' 75 impressions at #8.3. A title that starts with the searcher's exact phrase and says there is a picture should earn clicks at the same position.",
     "metric": "clicks",
     "secondary_metrics": [
@@ -6456,7 +6456,7 @@
     ],
     "pages_regex": "/learn/fantasy/witch\\.html$",
     "primary_source": "gsc",
-    "change": "Title 'Witch for Kids \u2013 Fun Facts & Storybook Fantasy Characters' -> 'Things Associated With a Storybook Witch \u2013 Witch Facts for Kids'. Description lists the items (broomstick, pointy hat, cauldron, black cat, spell book, wand). og/twitter/LearningResource aligned. Body: new 'Things Associated With a Storybook Witch' list section after the intro.",
+    "change": "Title 'Witch for Kids – Fun Facts & Storybook Fantasy Characters' -> 'Things Associated With a Storybook Witch – Witch Facts for Kids'. Description lists the items (broomstick, pointy hat, cauldron, black cat, spell book, wand). og/twitter/LearningResource aligned. Body: new 'Things Associated With a Storybook Witch' list section after the intro.",
     "hypothesis": "From T2 of the 2026-11-19 weekly report: 'things associated with (a) storybook witch(es)' variants drive nearly all Google impressions at position 5-8 with 0 clicks. A title and list that answer that exact question should earn clicks at the same position.",
     "metric": "clicks",
     "secondary_metrics": [
@@ -6561,7 +6561,7 @@
     ],
     "pages_regex": "/learn/vehicles/submarine\\.html$",
     "primary_source": "gsc",
-    "change": "Title 'Submarine for Kids \u2013 How They Dive, Periscopes & Fun Facts' -> 'What Is a Submarine? Submarine Facts for Kids & How They Dive'; description leads with a one-line definition and mentions submersibles; og/twitter aligned. Body: new 'Submarine or Submersible?' section (Alvin, Trieste, Deepsea Challenger); Deepest Dive fact corrected to credit submersibles.",
+    "change": "Title 'Submarine for Kids – How They Dive, Periscopes & Fun Facts' -> 'What Is a Submarine? Submarine Facts for Kids & How They Dive'; description leads with a one-line definition and mentions submersibles; og/twitter aligned. Body: new 'Submarine or Submersible?' section (Alvin, Trieste, Deepsea Challenger); Deepest Dive fact corrected to credit submersibles.",
     "hypothesis": "From T3 of the 2026-11-19 weekly report: 'what is submarine' 150 Google impressions at #10 with 0 clicks, and 'submersibles' rising (63 impressions, #46) with no page in the top 20. A title that asks the searcher's question plus a section that answers 'submersible' should lift clicks and pull 'submersibles' toward the first pages.",
     "metric": "clicks",
     "confounders": "Low volume. Google may rewrite the title. Also in hero-not-lazy and image-cache-week (images only).",
@@ -6784,6 +6784,27 @@
     "status": "running",
     "confounders": "Site-wide, no control group. Deployed the same day the Oct-Nov experiment holds were released, so later content edits overlap. Performance/measurement-only (holds_back false).",
     "next_action": "After 2027-01-25: compare Direct users by city and AdSense RPM against the pre-period; if real-visitor earnings fell, check that adsbygoogle.js still loads in a normal browser.",
+    "holds_back": false
+  },
+  {
+    "id": "hub-related-links",
+    "date": "2026-12-29",
+    "commits": [
+      "78f0c32"
+    ],
+    "pages_regex": "^/learn/(animals|birds|fruits|vegetables)/index\\.html$",
+    "change": "The Related Learning block on 182 pages now links the animals, birds, fruits and vegetables hubs (scripts/fix_hub_related_links.py); the vegetables, fruits and birds hubs link their sibling hubs in body text. Inbound internal links went from 4/6/14/18 to 187/188/197/200 pages. The hub pages' own content is unchanged apart from one sentence each.",
+    "hypothesis": "The vegetables hub (unknown to Google), and the birds and animals hubs (crawled, not indexed) get discovered or re-crawled and indexed once they are linked site-wide like the shapes and alphabet hubs, and start to earn impressions.",
+    "metric": "impressions",
+    "secondary_metrics": [
+      "position"
+    ],
+    "primary_measure_outside_gsc": "URL Inspection coverage state of the four hub URLs (seo/inspect_all.py), against the 2026-12-29 run.",
+    "window_days": 28,
+    "evaluate_after": "2027-01-26",
+    "status": "running",
+    "confounders": "Overlaps bot-guard (site-wide, measurement only). The owner may request indexing for the vegetables hub by hand, which would also explain a change in its state. The 178 pages carrying the block get four extra links but are not the measured pages.",
+    "next_action": "After 2027-01-26: re-inspect the four hubs; if still not indexed, strengthen their content (the vegetables and fruits hubs are about 500 words with no FAQ).",
     "holds_back": false
   }
 ]
