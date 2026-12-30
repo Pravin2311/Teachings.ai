@@ -6806,7 +6806,7 @@
     "window_days": 28,
     "evaluate_after": "2027-01-26",
     "status": "running",
-    "confounders": "Overlaps bot-guard (site-wide, measurement only). The owner may request indexing for the vegetables hub by hand, which would also explain a change in its state. The 178 pages carrying the block get four extra links but are not the measured pages. All four hubs changed content and links on the same day, so any change cannot be split between the two; there is no link-only control.",
+    "confounders": "Overlaps bot-guard (site-wide, measurement only). The owner may request indexing for the vegetables hub by hand, which would also explain a change in its state. The 178 pages carrying the block get four extra links but are not the measured pages. All four hubs changed content and links on the same day, so any change cannot be split between the two; there is no link-only control. Animals hub gained 6 new animal cards and copy changes on 12-30 (1553d37).",
     "next_action": "After 2027-01-26: re-inspect the four hubs and compare impressions with the pre-period. A change reflects links and content together. If any hub is still not indexed, look at how its child pages differ from indexed ones before editing again.",
     "holds_back": false
   },
@@ -7038,7 +7038,7 @@
     "evaluate_after": "2027-01-27",
     "status": "running",
     "holds_back": true,
-    "confounders": "bot-guard and hub-related-links are running; side rail ads turned on 12-30 (no effect on search CTR). Holiday season lowers school searches until about 01-05. Evaluate together with 2026-12-30-us-query-retitles. Shapes hub (learn/shapes/index.html) also gained links to 8 new shape pages and its title count changed 12 -> 19 on 12-30 (00f9bba); judge its CTR change with that in mind. The numbers hub gained links to numbers 11-20 on 12-30 (8e7fa6a), which may lift number-2 slightly. The electronics hub gained 7 new device cards and its description count changed 25 -> 32 on 12-30 (86cea55).",
+    "confounders": "bot-guard and hub-related-links are running; side rail ads turned on 12-30 (no effect on search CTR). Holiday season lowers school searches until about 01-05. Evaluate together with 2026-12-30-us-query-retitles. Shapes hub (learn/shapes/index.html) also gained links to 8 new shape pages and its title count changed 12 -> 19 on 12-30 (00f9bba); judge its CTR change with that in mind. The numbers hub gained links to numbers 11-20 on 12-30 (8e7fa6a), which may lift number-2 slightly. The electronics hub gained 7 new device cards and its description count changed 25 -> 32 on 12-30 (86cea55). The animals hub (which links cow) gained 6 new animals on 12-30 (1553d37).",
     "baseline": {
       "window": [
         "2026-11-30",
@@ -7208,6 +7208,35 @@
     "status": "running",
     "holds_back": true,
     "confounders": "Holiday season until about 01-05; new shape and number pages launched the same day.",
+    "baseline": {
+      "us": {
+        "clicks": 0,
+        "impressions": 0
+      }
+    }
+  },
+  {
+    "id": "2026-12-30-animals-and-sun-pages",
+    "date": "2026-12-30",
+    "commits": [
+      "1553d37"
+    ],
+    "pages_regex": "^/learn/(animals/(pig|sheep|rabbit|frog|butterfly|bee)|planets/sun)\\.html$",
+    "change": "7 new pages: pig, sheep, rabbit, frog, butterfly, bee (animals hub, now 21) and the Sun (planets hub).",
+    "hypothesis": "Animals earn about 54 US impressions per page and planets about 8 (90 days to 12-27), so expectations are lower than for shapes, numbers and electronics. Pages built around life-cycle and 'what do X eat' questions get indexed and reach 50+ US impressions each within 8 weeks.",
+    "metric": "impressions",
+    "secondary_metrics": [
+      "clicks",
+      "position",
+      "indexed"
+    ],
+    "segment": "country=usa",
+    "control": "none (new pages)",
+    "window_days": 28,
+    "evaluate_after": "2027-02-24",
+    "status": "running",
+    "holds_back": true,
+    "confounders": "Holiday season until about 01-05; shape, number and electronics pages launched the same day.",
     "baseline": {
       "us": {
         "clicks": 0,
