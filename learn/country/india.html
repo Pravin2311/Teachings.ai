@@ -55,16 +55,23 @@
 
   <!-- Analytics & Ads -->
   <script>
-    // bot-guard: automated browsers (navigator.webdriver) get no GA4 or AdSense. See scripts/fix_bot_guard.py.
+    // bot-guard: GA4 and AdSense load on the first scroll, key, tap or pointer move, never for automated browsers (navigator.webdriver). See scripts/fix_bot_guard.py.
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     (function () {
       if (navigator.webdriver) return;
       function load(src, cors) { var s = document.createElement('script'); s.async = true; s.src = src; if (cors) s.crossOrigin = 'anonymous'; document.head.appendChild(s); }
-      gtag('js', new Date());
-      gtag('config', 'G-XVYMNTZLQJ');
-      load('https://www.googletagmanager.com/gtag/js?id=G-XVYMNTZLQJ');
-      load('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7495143337429327', true);
+      function cmd() { return arguments; }
+      var done = false, ev = ['scroll', 'wheel', 'keydown', 'pointerdown', 'pointermove', 'touchstart'];
+      function go() {
+        if (done) return;
+        done = true;
+        ev.forEach(function (e) { removeEventListener(e, go, { passive: true }); });
+        dataLayer.splice(0, 0, cmd('js', new Date()), cmd('config', 'G-XVYMNTZLQJ'));
+        load('https://www.googletagmanager.com/gtag/js?id=G-XVYMNTZLQJ');
+        load('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7495143337429327', true);
+      }
+      ev.forEach(function (e) { addEventListener(e, go, { passive: true }); });
     })();
   </script>
 
