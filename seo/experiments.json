@@ -7016,5 +7016,116 @@
         }
       }
     }
+  },
+  {
+    "id": "2026-12-30-us-query-retitles-2",
+    "date": "2026-12-30",
+    "commits": [
+      "503e74c"
+    ],
+    "pages_regex": "^/learn/(numbers/number-2|shapes/(diamond|index)|animals/cow|electronics/(robot|index))\\.html$",
+    "change": "Second US retitle batch. Titles and descriptions (with og/twitter/JSON-LD copies) rewritten to answer the US queries each page already shows for: number 2 ('Number 2 for Kids: What Is 2, Two in Words & How to Count'), diamond ('What Shape Is a Diamond? Sides, Corners & Is It a Square'), shapes hub ('Shapes for Kids: Names of 12 Shapes with Sides & Corners'), cow ('Cows for Kids: What Is a Cow, What Cows Eat & Fun Facts'), robot ('Robot Facts for Kids: What Robots Are & How They Work'), electronics hub ('Electronics and Gadgets for Kids: How Everyday Devices Work'; description unchanged).",
+    "hypothesis": "US Search Console, 2026-11-30 to 12-27: the 6 pages had 907 impressions and 0 clicks. Matching titles to the queries ('2 in words', 'what shape is a diamond', 'names of shapes', 'what is cow', 'robot facts', 'electronics and gadgets') raises US CTR at the same positions.",
+    "metric": "ctr",
+    "secondary_metrics": [
+      "clicks",
+      "impressions",
+      "position"
+    ],
+    "segment": "country=usa",
+    "control": "learn/numbers/number-[013-9]|10.html and the other unchanged shape pages (low US volume; compare against site-wide US CTR too)",
+    "window_days": 28,
+    "evaluate_after": "2027-01-27",
+    "status": "running",
+    "holds_back": true,
+    "confounders": "bot-guard and hub-related-links are running; side rail ads turned on 12-30 (no effect on search CTR). Holiday season lowers school searches until about 01-05. Evaluate together with 2026-12-30-us-query-retitles.",
+    "baseline": {
+      "window": [
+        "2026-11-30",
+        "2026-12-27"
+      ],
+      "us": {
+        "clicks": 0,
+        "impressions": 907
+      },
+      "all": {
+        "clicks": 1,
+        "impressions": 3423
+      },
+      "pages": {
+        "learn/numbers/number-2.html": {
+          "us": {
+            "clicks": 0,
+            "impressions": 403,
+            "position": 15.31
+          },
+          "all": {
+            "clicks": 0,
+            "impressions": 990,
+            "position": 13.14
+          }
+        },
+        "learn/shapes/diamond.html": {
+          "us": {
+            "clicks": 0,
+            "impressions": 156,
+            "position": 21.77
+          },
+          "all": {
+            "clicks": 0,
+            "impressions": 895,
+            "position": 13.06
+          }
+        },
+        "learn/shapes/index.html": {
+          "us": {
+            "clicks": 0,
+            "impressions": 107,
+            "position": 10.97
+          },
+          "all": {
+            "clicks": 1,
+            "impressions": 638,
+            "position": 11.3
+          }
+        },
+        "learn/animals/cow.html": {
+          "us": {
+            "clicks": 0,
+            "impressions": 71,
+            "position": 13.32
+          },
+          "all": {
+            "clicks": 0,
+            "impressions": 361,
+            "position": 20.32
+          }
+        },
+        "learn/electronics/robot.html": {
+          "us": {
+            "clicks": 0,
+            "impressions": 109,
+            "position": 33.22
+          },
+          "all": {
+            "clicks": 0,
+            "impressions": 302,
+            "position": 37.56
+          }
+        },
+        "learn/electronics/index.html": {
+          "us": {
+            "clicks": 0,
+            "impressions": 61,
+            "position": 22.75
+          },
+          "all": {
+            "clicks": 0,
+            "impressions": 237,
+            "position": 16.38
+          }
+        }
+      }
+    }
   }
 ]
