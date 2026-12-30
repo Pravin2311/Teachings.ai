@@ -7038,7 +7038,7 @@
     "evaluate_after": "2027-01-27",
     "status": "running",
     "holds_back": true,
-    "confounders": "bot-guard and hub-related-links are running; side rail ads turned on 12-30 (no effect on search CTR). Holiday season lowers school searches until about 01-05. Evaluate together with 2026-12-30-us-query-retitles. Shapes hub (learn/shapes/index.html) also gained links to 8 new shape pages and its title count changed 12 -> 19 on 12-30 (00f9bba); judge its CTR change with that in mind. The numbers hub gained links to numbers 11-20 on 12-30 (8e7fa6a), which may lift number-2 slightly.",
+    "confounders": "bot-guard and hub-related-links are running; side rail ads turned on 12-30 (no effect on search CTR). Holiday season lowers school searches until about 01-05. Evaluate together with 2026-12-30-us-query-retitles. Shapes hub (learn/shapes/index.html) also gained links to 8 new shape pages and its title count changed 12 -> 19 on 12-30 (00f9bba); judge its CTR change with that in mind. The numbers hub gained links to numbers 11-20 on 12-30 (8e7fa6a), which may lift number-2 slightly. The electronics hub gained 7 new device cards and its description count changed 25 -> 32 on 12-30 (86cea55).",
     "baseline": {
       "window": [
         "2026-11-30",
@@ -7179,6 +7179,35 @@
     "status": "running",
     "holds_back": true,
     "confounders": "Holiday season until about 01-05; 2026-12-30-new-shape-pages launched the same day.",
+    "baseline": {
+      "us": {
+        "clicks": 0,
+        "impressions": 0
+      }
+    }
+  },
+  {
+    "id": "2026-12-30-electronics-what-is-pages",
+    "date": "2026-12-30",
+    "commits": [
+      "86cea55"
+    ],
+    "pages_regex": "^/learn/electronics/(computer|tablet|television|printer|battery|light-bulb|wifi)\\.html$",
+    "change": "7 new 'What is a ...?' electronics pages (computer, tablet, television, printer, battery, light bulb, Wi-Fi), linked from the electronics hub.",
+    "hypothesis": "'What is X' electronics pages already rank near page 1 in the US ('what is laptop' pos 8.8, 'what is charger' pos 7.2, 90 days to 12-27). New pages in the same pattern get indexed and reach 100+ US impressions each within 8 weeks.",
+    "metric": "impressions",
+    "secondary_metrics": [
+      "clicks",
+      "position",
+      "indexed"
+    ],
+    "segment": "country=usa",
+    "control": "none (new pages)",
+    "window_days": 28,
+    "evaluate_after": "2027-02-24",
+    "status": "running",
+    "holds_back": true,
+    "confounders": "Holiday season until about 01-05; new shape and number pages launched the same day.",
     "baseline": {
       "us": {
         "clicks": 0,
