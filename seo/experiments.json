@@ -7038,7 +7038,7 @@
     "evaluate_after": "2027-01-27",
     "status": "running",
     "holds_back": true,
-    "confounders": "bot-guard and hub-related-links are running; side rail ads turned on 12-30 (no effect on search CTR). Holiday season lowers school searches until about 01-05. Evaluate together with 2026-12-30-us-query-retitles.",
+    "confounders": "bot-guard and hub-related-links are running; side rail ads turned on 12-30 (no effect on search CTR). Holiday season lowers school searches until about 01-05. Evaluate together with 2026-12-30-us-query-retitles. Shapes hub (learn/shapes/index.html) also gained links to 8 new shape pages and its title count changed 12 -> 19 on 12-30 (00f9bba); judge its CTR change with that in mind.",
     "baseline": {
       "window": [
         "2026-11-30",
@@ -7125,6 +7125,35 @@
             "position": 16.38
           }
         }
+      }
+    }
+  },
+  {
+    "id": "2026-12-30-new-shape-pages",
+    "date": "2026-12-30",
+    "commits": [
+      "00f9bba"
+    ],
+    "pages_regex": "^/learn/shapes/(trapezoid|parallelogram|cube|sphere|cylinder|cone|pyramid|shapes-by-number-of-sides)\\.html$",
+    "change": "8 new shape pages (trapezoid, parallelogram, cube, sphere, cylinder, cone, square pyramid, shapes by number of sides), linked from the shapes hub.",
+    "hypothesis": "The shapes section earns about 185 US impressions per page (90 days to 12-27), second only to the alphabet among non-fruit sections, and octagon ranks for 'what shape has 8 sides' style queries. New pages in the same format get indexed and reach 100+ US impressions each within 8 weeks.",
+    "metric": "impressions",
+    "secondary_metrics": [
+      "clicks",
+      "position",
+      "indexed"
+    ],
+    "segment": "country=usa",
+    "control": "none (new pages)",
+    "window_days": 28,
+    "evaluate_after": "2027-02-24",
+    "status": "running",
+    "holds_back": true,
+    "confounders": "Holiday season until about 01-05; hub title change in 2026-12-30-us-query-retitles-2.",
+    "baseline": {
+      "us": {
+        "clicks": 0,
+        "impressions": 0
       }
     }
   }
