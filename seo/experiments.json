@@ -7038,7 +7038,7 @@
     "evaluate_after": "2027-01-27",
     "status": "running",
     "holds_back": true,
-    "confounders": "bot-guard and hub-related-links are running; side rail ads turned on 12-30 (no effect on search CTR). Holiday season lowers school searches until about 01-05. Evaluate together with 2026-12-30-us-query-retitles. Shapes hub (learn/shapes/index.html) also gained links to 8 new shape pages and its title count changed 12 -> 19 on 12-30 (00f9bba); judge its CTR change with that in mind.",
+    "confounders": "bot-guard and hub-related-links are running; side rail ads turned on 12-30 (no effect on search CTR). Holiday season lowers school searches until about 01-05. Evaluate together with 2026-12-30-us-query-retitles. Shapes hub (learn/shapes/index.html) also gained links to 8 new shape pages and its title count changed 12 -> 19 on 12-30 (00f9bba); judge its CTR change with that in mind. The numbers hub gained links to numbers 11-20 on 12-30 (8e7fa6a), which may lift number-2 slightly.",
     "baseline": {
       "window": [
         "2026-11-30",
@@ -7150,6 +7150,35 @@
     "status": "running",
     "holds_back": true,
     "confounders": "Holiday season until about 01-05; hub title change in 2026-12-30-us-query-retitles-2.",
+    "baseline": {
+      "us": {
+        "clicks": 0,
+        "impressions": 0
+      }
+    }
+  },
+  {
+    "id": "2026-12-30-number-pages-11-20",
+    "date": "2026-12-30",
+    "commits": [
+      "8e7fa6a"
+    ],
+    "pages_regex": "^/learn/numbers/number-(1[1-9]|20)\\.html$",
+    "change": "10 new number pages (11 to 20) in the 0-10 layout, linked from the numbers hub (now titled 0 to 20) and from number 10.",
+    "hypothesis": "Numbers earn about 258 US impressions per page (90 days to 12-27), the most of any section after the alphabet and fruits, with queries like '2 in words' and 'what is 2'. Pages for 11-20 get indexed and reach 100+ US impressions each within 8 weeks.",
+    "metric": "impressions",
+    "secondary_metrics": [
+      "clicks",
+      "position",
+      "indexed"
+    ],
+    "segment": "country=usa",
+    "control": "none (new pages)",
+    "window_days": 28,
+    "evaluate_after": "2027-02-24",
+    "status": "running",
+    "holds_back": true,
+    "confounders": "Holiday season until about 01-05; 2026-12-30-new-shape-pages launched the same day.",
     "baseline": {
       "us": {
         "clicks": 0,
